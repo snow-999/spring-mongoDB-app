@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: mongoDB-project
+
+# Source - https://stackoverflow.com/a/56372579
+# Posted by Rob Scully, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-04-20, License - CC BY-SA 4.0
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/studentdb
